@@ -1,0 +1,24 @@
+{
+  "name": "ajit-portfolio-backend",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Contact-form API for Ajit Kumar Yadav's portfolio: validates messages, stores them in MongoDB and emails them via Resend or Brevo.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "test:email": "node scripts/test-email.js"
+  },
+  "engines": {
+    "node": ">=18.17"
+  },
+  "dependencies": {
+    "cors": "^2.8.6",
+    "dotenv": "^17.2.4",
+    "express": "^5.2.1",
+    "express-rate-limit": "^8.7.3",
+    "helmet": "^8.3.0",
+    "mongoose": "^9.1.6"
+  }
+}
